@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "wlan.three.com.hk",
+        "epdg.epc.mnc000.mcc454.pub.3gppnetwork.org",
+        "ss.epdg.epc.mnc000.mcc454.pub.3gppnetwork.org",
+        "ss.epdg.epc.geo.mnc000.mcc454.pub.3gppnetwork.org"
+      ]
+    }
+  ]
+}
